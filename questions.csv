@@ -1,0 +1,21 @@
+question,document,section
+Kafka consumer lag is rising after a deploy. What should I check first?,kafka.md,Rising lag after a deploy
+Kafka backlog on a single partition?,kafka.md,Single partition backlog
+What should I check for Postgres pool exhaustion?,postgres.md,Pool exhaustion
+How do I identify a blocking session in Postgres?,postgres.md,Lock waits
+Redis evictions and memory?,redis.md,Memory evictions
+Why is our cache hit rate falling?,redis.md,Falling hit rate
+Gateway 502 after rollout?,gateway.md,HTTP 502 errors
+How do I trace gateway 504 timeouts?,gateway.md,HTTP 504 timeouts
+Kubernetes pod OOMKilled?,pods.md,OOMKilled
+Where do I check CrashLoopBackOff logs?,pods.md,CrashLoopBackOff
+Why are webhook events duplicate?,webhook.md,Duplicate events
+Webhook signature mismatch after delivery?,webhook.md,Signature mismatch
+Why are alert pages missing?,alerts.md,Missing pages
+Duplicate pages for the same alert?,alerts.md,Duplicate pages
+Worker queue backlog is rising?,queue.md,Rising backlog
+Dead letter queue spike?,queue.md,Dead letter spike
+How do I rotate Kafka consumer credentials?,,
+What is the Redis cache monthly cost?,,
+Who owns the gateway 502 dashboard?,,
+How do I renew a TLS certificate?,,
